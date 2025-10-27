@@ -22,6 +22,9 @@ public class ValidacionPasswordTest
 
     private bool ValidarContrasena(string passWord)
     {
+        if(!passWord.Any(char.IsUpper))
+            return false;
+        
         return passWord.Length > 8;
     }
 }
