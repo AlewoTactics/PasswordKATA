@@ -5,26 +5,20 @@ namespace ValidacionPassword;
 
 public class ValidacionPasswordTest
 {
+
     [Fact]
     public void Si_PasswordTieneMenosDe8Caracteres_Debe_RetornarFalse()
     {
-        bool passWordValido = ValidarContrasena("X"); 
+        Password password = new Password("X");
+        bool passWordValido = password.EsPasswordValida(); 
         passWordValido.Should().Be(false);
     }
     
     [Fact]
     public void Si_PasswordNoContieneUnaLetraMayuscula_Debe_RetornarFalse()
     {
-        bool passWordValido = ValidarContrasena("xxxxxxxxx"); 
+        Password password = new Password("xxxxxxxxx");
+        bool passWordValido = password.EsPasswordValida(); 
         passWordValido.Should().Be(false);
-    }
-    
-
-    private bool ValidarContrasena(string passWord)
-    {
-        if(!passWord.Any(char.IsUpper))
-            return false;
-        
-        return passWord.Length > 8;
     }
 }
