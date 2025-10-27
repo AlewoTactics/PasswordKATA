@@ -14,6 +14,6 @@ public class ValidacionContrasenaTest
 
     private bool ValidarContrasena(string s)
     {
-        throw new NotImplementedException();
+        return false;
     }
 }
