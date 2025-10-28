@@ -6,7 +6,7 @@ public class Password(string password)
 
     public bool EsPasswordValida()
     {
-        return  TieneAlmenosUnaMinuscula() && TieneAlmenosUnaMayuscula() && TieneMasDe8Caracteres();
+        return   TieneAlmenosUnaMinuscula() && TieneAlmenosUnaMayuscula() && TieneMasDe8Caracteres();
     }
 
     private bool TieneAlmenosUnaMayuscula() => _password.Any(char.IsUpper);

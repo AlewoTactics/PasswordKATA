@@ -30,4 +30,12 @@ public class ValidacionPasswordTest
         bool passWordValido = password.EsPasswordValida(); 
         passWordValido.Should().Be(false);
     }
+    
+    [Fact]
+    public void Si_PasswordNoContieneUnNumero_Debe_RetornarFalse()
+    {
+        Password password = new Password("XXXXXXXXXXXx");
+        bool passWordValido = password.EsPasswordValida(); 
+        passWordValido.Should().Be(false);
+    }
 }
