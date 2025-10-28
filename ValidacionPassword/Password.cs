@@ -2,7 +2,7 @@
 
 public class Password(string password)
 {
-    private string _password = password;
+    private readonly string _password = password;
 
     public bool EsPasswordValida()
     {
